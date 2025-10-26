@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.vpn-toggle" path="/org/gnome/shell/extensions/vpn-toggle/">
+    <key name="vpn-config-path" type="s">
+      <default>''</default>
+      <summary>VPN Configuration File Path</summary>
+      <description>Full path to your OpenVPN configuration file (e.g., /home/username/vpn/client.ovpn)</description>
+    </key>
+  </schema>
+</schemalist>

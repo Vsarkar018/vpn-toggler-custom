@@ -1,0 +1,9 @@
+{
+  "uuid": "vpn-toggle@custom",
+  "name": "VPN Toggle",
+  "description": "Toggle OpenVPN connection from Quick Settings with system tray indicator",
+  "version": 2,
+  "shell-version": ["46"],
+  "url": "https://github.com/yourusername/vpn-toggle-extension",
+  "settings-schema": "org.gnome.shell.extensions.vpn-toggle"
+}
